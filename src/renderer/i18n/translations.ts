@@ -1,6 +1,6 @@
 export const translations = {
   en: {
-    app: { name: 'ChiiMusik' },
+    app: { name: 'Fourlist' },
     nav: { library: 'Library', playlists: 'Playlists', stats: 'Stats', settings: 'Settings' },
     library: {
       title: 'Library',
@@ -50,7 +50,7 @@ export const translations = {
       blur: 'Blur background',
       blurOn: 'Blur on',
       blurOff: 'Blur off',
-      about: 'ChiiMusik',
+      about: 'Fourlist',
       aboutBody: 'A minimal desktop music player for Windows and Linux.',
     },
     player: {
@@ -92,7 +92,7 @@ export const translations = {
     common: { error: 'Something went wrong', ok: 'OK' },
   },
   id: {
-    app: { name: 'ChiiMusik' },
+    app: { name: 'Fourlist' },
     nav: { library: 'Pustaka', playlists: 'Playlist', stats: 'Statistik', settings: 'Pengaturan' },
     library: {
       title: 'Pustaka',
@@ -142,7 +142,7 @@ export const translations = {
       blur: 'Blur latar',
       blurOn: 'Blur aktif',
       blurOff: 'Blur nonaktif',
-      about: 'ChiiMusik',
+      about: 'Fourlist',
       aboutBody: 'Pemutar musik desktop minimal untuk Windows dan Linux.',
     },
     player: {

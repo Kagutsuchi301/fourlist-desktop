@@ -1,8 +1,8 @@
 {
-  "name": "chiimusik",
-  "productName": "ChiiMusik",
+  "name": "fourlist",
+  "productName": "Fourlist",
   "version": "0.1.0",
-  "description": "ChiiMusik - a minimal desktop music player for Windows and Linux",
+  "description": "Fourlist - a minimal desktop music player for Windows and Linux",
   "main": "dist/main/main.js",
   "author": "",
   "license": "MIT",
@@ -37,8 +37,8 @@
     "wait-on": "^8.0.1"
   },
   "build": {
-    "appId": "com.chiimusik.app",
-    "productName": "ChiiMusik",
+    "appId": "com.fourlist.app",
+    "productName": "Fourlist",
     "directories": {
       "output": "release",
       "buildResources": "resources"

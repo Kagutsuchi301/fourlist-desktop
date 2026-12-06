@@ -51,7 +51,7 @@ function createWindow() {
     minWidth: 900,
     minHeight: 600,
     backgroundColor: '#0A0A0C',
-    title: 'ChiiMusik',
+    title: 'Fourlist',
     webPreferences: {
       preload: path.join(__dirname, '../preload/preload.js'),
       contextIsolation: true,

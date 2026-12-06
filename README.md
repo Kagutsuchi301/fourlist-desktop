@@ -1,6 +1,6 @@
-# ChiiMusik (Desktop)
+# Fourlist (Desktop)
 
-ChiiMusik is a minimal, elegant desktop music player for **Windows** and **Linux**. This is the desktop version of the project (kept alongside the existing mobile Expo app in `../aria-music`).
+Fourlist is a minimal, elegant desktop music player for **Windows** and **Linux**. This is the desktop version of the project (kept alongside the existing mobile Expo app in `../aria-music`).
 
 ## Features
 
