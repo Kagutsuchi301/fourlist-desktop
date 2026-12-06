@@ -1,6 +1,6 @@
 # Fourlist (Desktop)
 
-Fourlist is a minimal, elegant desktop music player for **Windows** and **Linux**. This is the desktop version of the project (kept alongside the existing mobile Expo app in `../aria-music`).
+Fourlist is a minimal, elegant desktop music player for **Windows** and **Linux**. This is the desktop version of the project (kept alongside the existing mobile Expo app in `../mobile`).
 
 ## Features
 
@@ -19,7 +19,7 @@ Fourlist is a minimal, elegant desktop music player for **Windows** and **Linux*
 ## Run in development
 
 ```bash
-cd /home/kagutsuchi/Projects/aria-music-desktop
+cd /home/kagutsuchi/Projects/fourlist/desktop
 npm install
 npm run dev
 ```
